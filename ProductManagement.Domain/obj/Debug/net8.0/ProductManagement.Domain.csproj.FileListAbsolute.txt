@@ -1,0 +1,11 @@
+C:\Users\hp\Desktop\Task1SGT\ProductManagement\ProductManagement.Domain\bin\Debug\net8.0\ProductManagement.Domain.deps.json
+C:\Users\hp\Desktop\Task1SGT\ProductManagement\ProductManagement.Domain\bin\Debug\net8.0\ProductManagement.Domain.dll
+C:\Users\hp\Desktop\Task1SGT\ProductManagement\ProductManagement.Domain\bin\Debug\net8.0\ProductManagement.Domain.pdb
+C:\Users\hp\Desktop\Task1SGT\ProductManagement\ProductManagement.Domain\obj\Debug\net8.0\ProductManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\Task1SGT\ProductManagement\ProductManagement.Domain\obj\Debug\net8.0\ProductManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\Task1SGT\ProductManagement\ProductManagement.Domain\obj\Debug\net8.0\ProductManagement.Domain.AssemblyInfo.cs
+C:\Users\hp\Desktop\Task1SGT\ProductManagement\ProductManagement.Domain\obj\Debug\net8.0\ProductManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Task1SGT\ProductManagement\ProductManagement.Domain\obj\Debug\net8.0\ProductManagement.Domain.dll
+C:\Users\hp\Desktop\Task1SGT\ProductManagement\ProductManagement.Domain\obj\Debug\net8.0\refint\ProductManagement.Domain.dll
+C:\Users\hp\Desktop\Task1SGT\ProductManagement\ProductManagement.Domain\obj\Debug\net8.0\ProductManagement.Domain.pdb
+C:\Users\hp\Desktop\Task1SGT\ProductManagement\ProductManagement.Domain\obj\Debug\net8.0\ref\ProductManagement.Domain.dll
